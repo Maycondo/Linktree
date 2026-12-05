@@ -4,7 +4,6 @@ import "./index.css";
 
 import {
   FaArrowRight,
-  FaGithub,
   FaLinkedinIn,
   FaFileDownload,
   FaEnvelope,
@@ -15,10 +14,10 @@ import {
 const links = [
   {
     name: "Portfólio",
-    href: "https://portifolio-maycon-desenvolvedor-software.vercel.app/",
+    href: "https://www.maycondeveloper.com.br/",
     icon: FaArrowRight,
   },
-  { name: "GitHub", href: "https://github.com/Maycondo", icon: FaGithub },
+  { name: "WhatsApp", href: "https://wa.me/82988172684", icon: FaWhatsapp },
   {
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/maycon-douglas-b97786306/",
